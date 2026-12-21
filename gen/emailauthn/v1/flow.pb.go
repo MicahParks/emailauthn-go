@@ -272,7 +272,8 @@ type PasswordChangeReason int32
 const (
 	PasswordChangeReason_PASSWORD_CHANGE_REASON_UNSPECIFIED PasswordChangeReason = 0
 	PasswordChangeReason_PASSWORD_CHANGE_REASON_RESET       PasswordChangeReason = 1
-	// The policy collects a password from a new user.
+	// The policy collects a password at sign-up. Also asked of a user whose earlier password the
+	// first proof of their address removed.
 	PasswordChangeReason_PASSWORD_CHANGE_REASON_SIGN_UP PasswordChangeReason = 2
 	// A secret-key caller or an admin required a change.
 	PasswordChangeReason_PASSWORD_CHANGE_REASON_REQUIRED PasswordChangeReason = 3
